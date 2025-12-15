@@ -1,0 +1,117 @@
+/* Modern Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 40px;
+  max-width: 1200px;
+  margin: 60px auto;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #4a0e2e, #2c081b); /* darker gradient */
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(255, 20, 147, 0.2);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  gap: 40px;
+}
+
+/* Left: Profile Image */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  order: 0; /* ensures image is on the left */
+}
+
+.profile-pic {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgba(255, 20, 147, 0.6);
+  box-shadow: 0 10px 25px rgba(255, 20, 147, 0.25);
+  transition: 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(255, 20, 147, 0.35);
+}
+
+/* Right: Text Section */
+.hero-text {
+  flex: 1.2;
+  text-align: left;
+  padding-left: 40px;
+  order: 1; /* ensures text is on the right */
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #ff4f9a;
+}
+
+.hero-text h1 span {
+  color: #ff73b5;
+}
+
+.hero-text p {
+  margin: 25px 0;
+  color: #ffc3dd;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+/* Modern Button */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #ff2d7f, #b30059);
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 18px rgba(255, 20, 147, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 22px rgba(255, 20, 147, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 25px;
+  }
+
+  .hero-image {
+    order: 0;
+    margin-bottom: 30px;
+  }
+
+  .hero-text {
+    order: 1;
+    padding-left: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .profile-pic {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-text p {
+    margin: 20px auto;
+  }
+}

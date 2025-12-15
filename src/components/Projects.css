@@ -1,0 +1,78 @@
+.projects {
+  padding: 100px 20px;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Pink Heading */
+.projects h2 {
+  font-size: 36px;
+  color: #ff4f9a; /* neon pink heading */
+  margin-bottom: 50px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Pink underline */
+.projects h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #ff2d7f; /* brighter magenta */
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Grid Layout */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Project Card */
+.project-card {
+  background: #fff0f7; /* very light pink card */
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255, 20, 147, 0.15); /* pink shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover Animation */
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(255, 20, 147, 0.25); /* stronger pink glow */
+}
+
+/* Card Title */
+.project-card h3 {
+  font-size: 22px;
+  color: #b30059; /* strong raspberry pink */
+  margin-bottom: 15px;
+}
+
+/* Card Text */
+.project-card p {
+  font-size: 16px;
+  color: #7a3a52; /* muted rose-gray for readability */
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .projects h2 {
+    font-size: 28px;
+  }
+
+  .project-card h3 {
+    font-size: 20px;
+  }
+
+  .project-card p {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,82 @@
+.qualifications {
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #fff, #fff5fa);
+  text-align: center;
+}
+
+/* Title */
+.qualifications h2 {
+  font-size: 36px;
+  color: #b40050;
+  margin-bottom: 60px;
+  position: relative;
+  display: inline-block;
+}
+
+.qualifications h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #b40050, #ff7ab8);
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+/* Grid */
+.qual-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.qual-card {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(180, 0, 80, 0.12);
+  backdrop-filter: blur(6px);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Gradient top accent */
+.qual-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(90deg, #b40050, #ff7ab8);
+}
+
+/* Hover */
+.qual-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(180, 0, 80, 0.25);
+}
+
+/* Text */
+.qual-card p {
+  margin: 0;
+  font-size: 16px;
+  color: #8a003c;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .qualifications h2 {
+    font-size: 28px;
+  }
+
+  .qual-card {
+    padding: 24px 20px;
+  }
+}

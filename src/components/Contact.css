@@ -1,0 +1,102 @@
+.contact {
+  padding: 110px 20px;
+  text-align: center;
+  max-width: 950px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #ffffff, #fff5fa);
+  border-radius: 24px;
+}
+
+/* Title */
+.contact h2 {
+  font-size: 38px;
+  color: #b40050;
+  margin-bottom: 25px;
+  position: relative;
+  display: inline-block;
+}
+
+.contact h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #b40050, #ff7ab8);
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+/* Subtitle */
+.contact > p {
+  font-size: 18px;
+  color: #7a3a52;
+  margin-bottom: 45px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Contact Card */
+.contact-box {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(180, 0, 80, 0.18);
+  backdrop-filter: blur(10px);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Gradient Accent Line */
+.contact-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(90deg, #b40050, #ff7ab8);
+}
+
+/* Hover */
+.contact-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 55px rgba(180, 0, 80, 0.3);
+}
+
+/* Contact Details */
+.contact-box p {
+  font-size: 17px;
+  margin: 14px 0;
+  color: #6b2a46;
+  line-height: 1.6;
+}
+
+.contact-box strong {
+  color: #b40050;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .contact {
+    padding: 80px 15px;
+  }
+
+  .contact h2 {
+    font-size: 30px;
+  }
+
+  .contact > p {
+    font-size: 16px;
+  }
+
+  .contact-box {
+    padding: 25px 20px;
+  }
+
+  .contact-box p {
+    font-size: 15px;
+  }
+}

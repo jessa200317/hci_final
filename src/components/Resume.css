@@ -1,0 +1,36 @@
+.resume {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.resume h2 {
+  font-size: 36px;
+  color: #053f0d;
+  margin-bottom: 40px;
+}
+
+.resume-box {
+  background: white;
+  padding: 30px;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.resume-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #053f0d;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.resume-btn:hover {
+  background: #086a15;
+}

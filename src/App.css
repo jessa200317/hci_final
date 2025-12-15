@@ -1,0 +1,112 @@
+/* DEFAULT LIGHT MODE */
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* DARK MODE */
+body.dark-mode {
+  background: #121212;
+  color: #e8e8e8;
+}
+
+/* Smooth fade animation */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* SLIDE IN */
+.slide-in {
+  animation: slideIn 1s ease forwards;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* GRID LAYOUT */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.7fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* GLASS EFFECT CARD STYLE */
+section {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.5);
+ 
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+body.dark-mode section {
+  background: rgba(0,0,0,0.4);
+}
+
+/* ON HOVER - FLOAT EFFECT*/
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+}
+
+/* HEADERS */
+h2 {
+  margin: 0 0 15px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid rgba(0,0,0,0.1);
+}
+
+body.dark-mode h2 {
+  border-bottom-color: rgba(255,255,255,0.2);
+}
+
+/* Profile Image */
+.profile {
+  text-align: center;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  border: 3px solid rgba(0,0,0,0.2);
+  margin: 0 auto 15px;
+  transition: 0.3s ease;
+}
+
+body.dark-mode .profile-pic {
+  border-color: rgba(255,255,255,0.4);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1100px) {
+  .main-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+

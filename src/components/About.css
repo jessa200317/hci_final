@@ -1,0 +1,65 @@
+.about {
+  padding: 100px 20px;
+  background: #4a0e2e; /* dark plum/pink background */
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255, 20, 147, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(255, 20, 147, 0.25);
+}
+
+/* COLOR CHANGING ANIMATION */
+.about h2 {
+  font-size: 36px;
+  color: #ff4f9a;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+  animation: colorChange 1s infinite alternate;
+}
+
+/* Animated underline */
+.about h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #ff2d7f;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+@keyframes colorChange {
+  0% { color: #ff4f9a; }   /* dark neon pink */
+  50% { color: #ff73b5; }  /* soft bright pink */
+  100% { color: #ff9acb; } /* pastel rose pink */
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ffbdd8;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .about {
+    padding: 60px 20px;
+  }
+
+  .about h2 {
+    font-size: 28px;
+  }
+
+  .about p {
+    font-size: 16px;
+  }
+}
